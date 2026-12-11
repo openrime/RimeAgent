@@ -10,7 +10,7 @@ tags: [ai, runtime]
 
 ## Responsibility
 
-The standalone public `openrime/rimeagent` repository owns domain-neutral agent sessions, tool scheduling, streaming model protocols, durable stores, schema migration and recovery. Source and tests retain the upstream provenance recorded in [UPSTREAM.md](UPSTREAM.md) and the original MIT license. The initial extraction preserves engine behavior from RimeCut's former workspace package.
+The standalone public `openrime/rimeagent` repository owns domain-neutral agent sessions, tool scheduling, streaming model protocols, durable stores, schema migration and recovery. Source-module responsibilities and runtime/storage/backend boundaries are defined in [src/SPEC.md](src/SPEC.md). Source and tests retain the upstream provenance recorded in [UPSTREAM.md](UPSTREAM.md) and the original MIT license. The initial extraction preserves engine behavior from RimeCut's former workspace package.
 
 ## Public Package Boundary
 
